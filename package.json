@@ -1,0 +1,32 @@
+{
+  "name": "env-schema-guard",
+  "version": "0.1.0",
+  "description": "Zero-dependency .env schema validator, secret leak scanner, and env.d.ts generator for CI and pre-commit hooks.",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "env-schema-guard": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "schema",
+    "security",
+    "secret-scanner",
+    "pre-commit",
+    "cli",
+    "typescript"
+  ],
+  "author": "fxiao9642",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fxiao9642/env-schema-guard.git"
+  }
+}
